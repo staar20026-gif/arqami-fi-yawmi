@@ -1,0 +1,6 @@
+{
+  "name": "أرقامي في يومي",
+  "description": "تطبيق ويب تعليمي عربي (PWA) لدعم ذوي عسر الحساب (7–15 سنة) يعمل بدون إنترنت عبر 6 أقسام حياتية وأدوات بصرية واختبارات متدرّجة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
